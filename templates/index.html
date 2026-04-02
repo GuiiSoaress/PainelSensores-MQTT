@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitor de Sensores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Monitor de Sensores</h1>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="card" id="card-temperatura">
+        <div class="card-icon">🌡</div>
+        <div class="card-info">
+          <span class="card-label">Temperatura</span>
+          <div class="card-value-row">
+            <span class="card-value" id="temperatura">--</span>
+            <span class="card-unit">°C</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="card-umidade">
+        <div class="card-icon">💧</div>
+        <div class="card-info">
+          <span class="card-label">Umidade</span>
+          <div class="card-value-row">
+            <span class="card-value" id="umidade">--</span>
+            <span class="card-unit">%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="card-pressao">
+        <div class="card-icon">🔵</div>
+        <div class="card-info">
+          <span class="card-label">Pressão</span>
+          <div class="card-value-row">
+            <span class="card-value" id="pressao">--</span>
+            <span class="card-unit">hPa</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="card-umidade_solo">
+        <div class="card-icon">🌱</div>
+        <div class="card-info">
+          <span class="card-label">Umidade do Solo</span>
+          <div class="card-value-row">
+            <span class="card-value" id="umidade_solo">--</span>
+            <span class="card-unit">%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="card-co2">
+        <div class="card-icon">☁</div>
+        <div class="card-info">
+          <span class="card-label">Nível de CO₂</span>
+          <div class="card-value-row">
+            <span class="card-value" id="co2">--</span>
+            <span class="card-unit">ppm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2>Histórico — ThingSpeak</h2>
+
+    <div class="graficos">
+      <iframe src="https://thingspeak.com/channels/3323167/charts/1?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&title=Temperatura&type=line"></iframe>
+      <iframe src="https://thingspeak.com/channels/3323167/charts/2?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&title=Umidade&type=line"></iframe>
+      <iframe src="https://thingspeak.com/channels/3323167/charts/3?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&title=Press%C3%A3o&type=line"></iframe>
+      <iframe src="https://thingspeak.com/channels/3323167/charts/4?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&title=Umidade+do+Solo&type=line"></iframe>
+      <iframe src="https://thingspeak.com/channels/3323167/charts/5?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&title=Co2&type=line"></iframe>
+    </div>
+  </main>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
